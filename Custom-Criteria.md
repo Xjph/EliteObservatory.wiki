@@ -1,4 +1,4 @@
-Element: ObservatoryCriteria
+	Element: ObservatoryCriteria
 		All criteria are contained withing a single root ObservatoryCriteria element,
 		this is required and there must be only one. 
 	
