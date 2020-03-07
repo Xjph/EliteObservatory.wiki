@@ -77,7 +77,10 @@
 			Age_MY
 			WasDiscovered
 			WasMapped
+			ReserveLevel
 			Rings
+			Ring:Count
+			Ring:{n}:{Property}
 			PlanetClass:{Class Name}
 			Parent:{Parent Body Event Data}
 			
@@ -89,6 +92,15 @@
 		class must be an exact case-insensitive match for the class text found in the
 		journal file. For example "PlanetClass:Sudarsky class V gas giant".
 		
+		ReserveLevel returns a number from 1 (depleted) to 5 (pristine).
+
+		Ring can be used to get a simple count of the rings with the "Count" property,
+		or specific information about rings by specifying a ring number followed by one
+		of "InnerRad", "OuterRad", "Mass", or "Class".
+		"Class" must be followed by a specific class to check for when used as a value,
+		e.g. "Ring:2:Class:Metallic". A specific class is not necessary when used as a 
+		detail item.
+
 		Rings returns a simple count of the number of rings a body has. Details of those
 		rings are not yet available. This may change in a later version.
 		
