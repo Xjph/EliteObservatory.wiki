@@ -86,6 +86,7 @@
 			AtmosphereType:{Type}
 			AtmosphereComposition:{Element}
 			ParentType:{n}:{Type}
+			StarType:{Type}
 			
 		TerraformState, Atmosphere, and Volcanism return a simple 1 or 0 if they
 		are populated, there is not currently a means to check for specific atmosphere
@@ -124,6 +125,10 @@
  		ParentType checks the nth parent body type against the type specificed (options
 		"Planet", "Star", and "Null") and returns 1 for a match, or 0 otherwise, e.g.,
 		"ParentType:1:Planet".
+
+		StarType works much like PlanetClass and checks for a specific star type, as
+		provided after the ":". Provided type to check for must match the types used
+		in the journal file, e.g., "StarType:H" for black holes.
 		
 	Element: Description
 		Contains simple text which is displayed in Observatory's description column.
